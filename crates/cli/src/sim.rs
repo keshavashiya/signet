@@ -87,7 +87,7 @@ const SCHEMES: &[Scheme] = &[
         name: "FN-DSA-512",
         trailer: 666,
         pq: true,
-        note: "FIPS 206 draft",
+        note: "FIPS 206 unpublished",
     },
     Scheme {
         name: "ML-DSA-44",

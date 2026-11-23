@@ -139,7 +139,7 @@ through `kem_pubkey`. `sig` covers those bytes and is not itself signed. A cert
 with an FN-DSA-512 key and no KEM key is **1617 bytes**.
 
 The three cryptographic fields are length-prefixed rather than fixed-width
-because the signature suite is not settled: FIPS 206 is draft, and a NIST
+because the signature suite is not settled: FIPS 206 is not yet published, and a NIST
 round-3 candidate with a 200-byte signature would change these sizes entirely.
 Six bytes of framing on an object that travels out of band is cheap
 protection against a wire-format break.
@@ -684,7 +684,7 @@ Security level 1, in bytes:
 | Ed25519 | 32 | 64 | classical, **not PQ** |
 | SQIsign-I | 83 | 200 | NIST round 3 |
 | MAYO-1 | 1456 | 464 | NIST round 3 |
-| FN-DSA-512 | 897 | 666 | FIPS 206 (draft) |
+| FN-DSA-512 | 897 | 666 | FIPS 206 (in development, unpublished) |
 | ML-DSA-44 | 1312 | 2420 | FIPS 204 |
 | SLH-DSA-128s | 32 | 7856 | FIPS 205 |
 | ML-KEM-768 | 1184 | 1088 | FIPS 203 |
@@ -716,7 +716,8 @@ Known open problems, numbered so other documents can cite them:
 3. **Burst loss is unmodelled.** The redundancy in [Section 7](#7-fragmentation)
    assumes independent loss. Real links lose consecutive frames, which erasure
    coding across a small `k` handles poorly. Interleaving may be required.
-4. **FN-DSA is a draft standard.** FIPS 206 is not final. If a round-3 candidate
+4. **FN-DSA is not yet a standard.** FIPS 206 is in development, and NIST has
+   published no draft of it. If a round-3 candidate
    with a 200-byte signature is standardised, the `Signed` class becomes
    much cheaper and some of the tiering in [Section 4.1](#41-choosing-a-class) may
    become unnecessary.

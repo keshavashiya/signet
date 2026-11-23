@@ -10,6 +10,12 @@ Implementations should pin a commit.
 
 ## [Unreleased]
 
+### Changed
+
+- **FN-DSA is called unpublished, not draft.** NIST lists FIPS 206 as "in
+  development" and has published no draft of it, so the spec, the docs and
+  the `signet sim` note no longer call it a draft standard.
+
 ### Security
 
 - **A forged far-future interval no longer stalls the receiver.** The

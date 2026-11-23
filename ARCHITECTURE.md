@@ -146,7 +146,7 @@ exactly that case.
 | `Mac` | `[u8; 16]` | Truncated. A blind forgery lands with probability 2⁻¹²⁸ per try; Grover does not help, because a receiver checks each guess. |
 | `Class` | enum | The one place a `u8` becomes a decision, so it validates on decode. |
 | `TimeBound` | `{earliest, latest}` | Never a point, because no off-grid source gives one, and a point would overstate the security. |
-| `Alg` | enum | One byte of signature agility, because FIPS 206 is draft. |
+| `Alg` | enum | One byte of signature agility, because FIPS 206 is not yet published. |
 | `Role` | enum | Unknown values degrade to `Civilian`: a future role must fail to grant privilege, not fail to decode. |
 | `Error` | enum | Every decode failure is a value. Radio input never panics. |
 

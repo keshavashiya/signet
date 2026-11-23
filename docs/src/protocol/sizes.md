@@ -10,7 +10,7 @@ level 1 (roughly AES-128 equivalent) in bytes.
 | Ed25519 | 32 | 64 | RFC 8032 | Classical, **not post-quantum** |
 | SQIsign-I | 83 | 200 | NIST additional signatures | Round 3 (May 2026) |
 | MAYO-1 | 1456 | 464 | NIST additional signatures | Round 3 |
-| FN-DSA-512 | 897 | 666 | FIPS 206 | **Draft**; final expected late 2026 |
+| FN-DSA-512 | 897 | 666 | FIPS 206 | **In development**; no draft published |
 | ML-DSA-44 | 1312 | 2420 | FIPS 204 | Final, Aug 2024 |
 | SLH-DSA-128s | 32 | 7856 | FIPS 205 | Final, Aug 2024 |
 
@@ -84,7 +84,7 @@ measurement is Radio work, on real hardware.
 - [FIPS 203: ML-KEM](https://csrc.nist.gov/pubs/fips/203/final)
 - [FIPS 204: ML-DSA](https://csrc.nist.gov/pubs/fips/204/final)
 - [FIPS 205: SLH-DSA](https://csrc.nist.gov/pubs/fips/205/final)
-- [FIPS 206: FN-DSA (draft status)](https://www.digicert.com/blog/quantum-ready-fndsa-nears-draft-approval)
+- [NIST PQC standardization: FIPS 206 "in development"](https://csrc.nist.gov/projects/post-quantum-cryptography/post-quantum-cryptography-standardization)
 - [NIST IR 8610: round 2 status report and round 3 selections](https://csrc.nist.gov/pubs/ir/8610/final)
 - [NIST: nine candidates advance to round 3, and HAWK's withdrawal](https://www.nist.gov/news-events/news/2026/05/nine-candidates-advance-third-round-additional-digital-signatures-pqc)
 - [SQIsign round-3 specification, v3.0](https://csrc.nist.gov/csrc/media/Projects/pqc-dig-sig/documents/sqisign_specification.pdf)

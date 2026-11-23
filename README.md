@@ -47,7 +47,7 @@ Ed25519            NO       64       1      1255    80.0%      1569  1x  what ev
 TESLA (SHA-256)   yes       48       1      1133    80.0%      1416  1x  16B MAC + 32B disclosed key
 SQIsign-I         yes      200     3/2      6470    89.6%      7221  5x  NIST round 3; slow to sign
 MAYO-1            yes      464     4/3      8626    81.9%     10530  7x  NIST round 3
-FN-DSA-512        yes      666     6/4     12939    90.1%     14359  10x  FIPS 206 draft
+FN-DSA-512        yes      666     6/4     12939    90.1%     14359  10x  FIPS 206 unpublished
 ML-DSA-44         yes     2420   16/12     34505    79.8%     43226  31x  FIPS 204, the safe default
 SLH-DSA-128s      yes     7856   50/38    107827    81.4%    132475  94x  FIPS 205, hash-based root
 ```

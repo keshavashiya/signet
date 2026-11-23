@@ -19,7 +19,7 @@
 //!
 //! # Stability warning
 //!
-//! **FIPS 206 is still draft.** The upstream crate warns that key encodings,
+//! **FIPS 206 is not yet published.** The upstream crate warns that key encodings,
 //! pre-hashing, and domain separation may all change before the standard is
 //! published, and keys generated today may not interoperate with it. Signet
 //! carries an explicit [`Alg`] byte in every cert precisely so this is a
